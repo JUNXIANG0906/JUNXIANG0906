@@ -101,7 +101,7 @@
         <li>Slides and certificate included in the repository</li>
       </ul>
       <p align="center">
-        <a href="[ASEAN DSE Repository Link]"><strong>📁 GitHub Repository</strong></a>
+        <a href="https://github.com/JUNXIANG0906/asean-dse-2026"><strong>📁 GitHub Repository</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -142,7 +142,7 @@
 ## 🔹 07 / ACHIEVEMENTS &amp; CERTIFICATIONS
 
 - 🏆 **ASEAN DSE 2026 National Finalist:** Food security app project, advanced to the national final *(2026)*.
-- 📜 **Certificate:** ASEAN DSE 2026 National Final [[View Certificate]]([https://github.com/JUNXIANG0906/asean-dse-2026]/tree/main/certificate)
+- 📜 **Certificate:** ASEAN DSE 2026 National Final [View Certificate](https://github.com/JUNXIANG0906/asean-dse-2026/blob/main/certificate.pdf)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:BFE1FF,100:1D4ED8&height=3" width="100%">
 
